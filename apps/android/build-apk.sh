@@ -81,7 +81,8 @@ fi
 
 "$APKSIGNER" sign --ks "$KEYSTORE" --ks-pass pass:android --key-pass pass:android \
   --ks-key-alias androiddebugkey --out "$OUT" "$WORK/aligned.apk"
-cp "$OUT" "$ROOT/apps/studio/release/Grove-Field.apk"
+mkdir -p "$ROOT/apps/studio/release"
+cp "$OUT" "$ROOT/apps/studio/release/Grove-Field.apk" 2>/dev/null || true
 cp "$OUT" "$ANDROID_DIR/Grove-Field.apk"
 "$APKSIGNER" verify --verbose "$OUT"
 ls -lh "$OUT"

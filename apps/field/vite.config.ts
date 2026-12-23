@@ -4,7 +4,7 @@ import path from "node:path";
 
 export default defineConfig({
   plugins: [preact()],
-  base: "/",
+  base: process.env.VITE_BASE || "/",
   resolve: {
     alias: {
       "@grove/core": path.resolve(__dirname, "../../packages/core/src/index.ts"),
