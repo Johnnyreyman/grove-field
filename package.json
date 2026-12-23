@@ -1,0 +1,13 @@
+{
+  "name": "grove-field",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Grove Field walks a process tree and writes the notes.",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "dev": "npm run dev -w @grove/field",
+    "build": "npm run build -w @grove/field",
+    "preview": "npm run preview -w @grove/field",
+    "test": "node --experimental-strip-types packages/core/src/core.test.ts"
+  }
+}
